@@ -1,0 +1,1 @@
+core-ping-kit probes dns txt records with a short timeout and prints plain output.
